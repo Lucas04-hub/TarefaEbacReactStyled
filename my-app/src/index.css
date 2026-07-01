@@ -1,0 +1,6 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #7047eb 0%, #13022a 100%);
+  font-family: 'Roboto', Arial, Helvetica, sans-serif;
+}
